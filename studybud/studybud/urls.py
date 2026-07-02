@@ -21,7 +21,10 @@ def home(request):
     
     return HttpResponse("Hello, World!")
 
+def room(request):
+    return HttpResponse("ROOM")
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', home)
+    path('', home),
+    path('room/', room),
 ]
